@@ -1,0 +1,42 @@
+/* 
+  Localizable.strings
+  SnakeUI
+
+  Created by MacBook on 16.11.2025.
+  
+*/
+"game_title" = "Snakes and Ladders";
+"start_subtitle" = "Choose players and start the game";
+"players_count_title" = "Number of players";
+"start_button_title" = "Start game";
+
+"game_nav_title" = "Game board";
+"game_for_n_players_title" = "Game for %d players";
+"current_player_title" = "Player %d's turn";
+"dice_value_title" = "Dice: %d";
+
+"players_positions_title" = "Players positions:";
+"player_position_line" = "Player %d: tile %d";
+
+"game_started_message" = "The game has started!";
+"player_moved_message" = "Player %d rolled %d and moved to tile %d";
+"player_finished_message" = "Player %d rolled %d and reached the finish! 🎉";
+
+"roll_dice_button_title" = "Roll the dice";
+
+"current_player_title" = "Player turn:";
+"last_roll_title" = "Roll:";
+"roll_dice_button_title" = "Roll dice";
+"rolling_button_title" = "Rolling...";
+"new_game_button_title" = "New game";
+
+"cell_effect_title" = "You landed on a special tile!";
+"cell_effect_ladder_format" = "Ladder: move forward by %d cells.";
+"cell_effect_snake_format" = "Snake: move back by %d cells.";
+"confirm_cell_effect_button_title" = "Apply tile effect";
+
+"winner_title" = "Victory!";
+"winner_message_prefix" = "Winner: ";
+"winner_message_suffix" = "!";
+"close_winner_button_title" = "OK";
+

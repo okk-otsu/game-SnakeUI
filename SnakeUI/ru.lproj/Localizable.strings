@@ -1,0 +1,41 @@
+/* 
+  Localizable.strings
+  SnakeUI
+
+  Created by MacBook on 16.11.2025.
+  
+*/
+"game_title" = "Лестницы и змеи";
+"start_subtitle" = "Выбери игроков и начни игру";
+"players_count_title" = "Количество игроков";
+"start_button_title" = "Начать игру";
+
+"game_nav_title" = "Игровое поле";
+"game_for_n_players_title" = "Игра для %d игроков";
+"current_player_title" = "Ход игрока %d";
+"dice_value_title" = "Кубик: %d";
+
+"players_positions_title" = "Позиции игроков:";
+"player_position_line" = "Игрок %d: клетка %d";
+
+"game_started_message" = "Игра началась!";
+"player_moved_message" = "Игрок %d бросил %d и перешёл на клетку %d";
+"player_finished_message" = "Игрок %d бросил %d и ДОШЁЛ до финиша! 🎉";
+
+"roll_dice_button_title" = "Бросить кубик";
+
+"current_player_title" = "Ход игрока:";
+"last_roll_title" = "Выпавшее число:";
+"roll_dice_button_title" = "Бросить кубик";
+"rolling_button_title" = "Кубик крутится...";
+"new_game_button_title" = "Новая игра";
+
+"cell_effect_title" = "Вы попали на особую клетку!";
+"cell_effect_ladder_format" = "Лестница: переместиться вперёд на %d клеток.";
+"cell_effect_snake_format" = "Змея: переместиться назад на %d клеток.";
+"confirm_cell_effect_button_title" = "Подтвердить эффект клетки";
+
+"winner_title" = "Победа!";
+"winner_message_prefix" = "Победил ";
+"winner_message_suffix" = "!";
+"close_winner_button_title" = "Ок";
